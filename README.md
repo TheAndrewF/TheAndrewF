@@ -7,7 +7,6 @@ Emergent Ventures grantee.
 ## Projects
 - **[PolyCrunch](https://github.com/TheAndrewF/polycrunch)** — Home of **CrunchReLU**, a C1-continuous piecewise cubic parametric activation function (independent learnable `a` and `b` parameters) with custom fused Triton kernels, benchmarked on FineWeb-Edu.
 - **[WagnAI](https://github.com/TheAndrewF/WagnAI)** — Standalone Windows desktop AI agent.
-- **[CrunchFPS](https://github.com/TheAndrewF/CrunchFPS)** — Lightweight performance tooling.
 
 ## Hardware & Stack
 - Workstation: Ryzen 7 5700X | RTX 5060 Ti (16GB) | 32GB DDR4
